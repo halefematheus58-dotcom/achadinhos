@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ACHADINHOS PIME</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#0d0d0d;
+      color:white;
+    }
+
+    /* HEADER */
+
+    header{
+      background:linear-gradient(135deg,#00c3ff,#005bea);
+      padding:30px 8%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      flex-wrap:wrap;
+      box-shadow:0 4px 20px rgba(0,0,0,0.5);
+    }
+
+    .logo h1{
+      font-size:38px;
+      letter-spacing:2px;
+    }
+
+    .logo p{
+      margin-top:5px;
+      opacity:0.9;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin-left:25px;
+      font-size:17px;
+      transition:0.3s;
+      font-weight:bold;
+    }
+
+    nav a:hover{
+      color:#ffe600;
+    }
+
+    /* HERO */
+
+    .hero{
+      width:100%;
+      min-height:500px;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      padding:60px 20px;
+      background:
+      linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+      url("https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=1400&auto=format&fit=crop");
+
+      background-size:cover;
+      background-position:center;
+    }
+
+    .hero-content{
+      max-width:800px;
+    }
+
+    .hero h2{
+      font-size:55px;
+      margin-bottom:20px;
+    }
+
+    .hero p{
+      font-size:20px;
+      color:#ddd;
+      line-height:1.6;
+      margin-bottom:30px;
+    }
+
+    .hero-btn{
+      display:inline-block;
+      padding:15px 35px;
+      background:#00c3ff;
+      color:white;
+      text-decoration:none;
+      border-radius:10px;
+      font-size:18px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .hero-btn:hover{
+      background:#005bea;
+      transform:scale(1.05);
+    }
+
+    /* CONFIANÇA */
+
+    .trust{
+      display:flex;
+      justify-content:center;
+      gap:30px;
+      flex-wrap:wrap;
+      padding:50px 8%;
+      background:#111;
+    }
+
+    .trust-box{
+      background:#1a1a1a;
+      padding:25px;
+      border-radius:15px;
+      width:250px;
+      text-align:center;
+      box-shadow:0 0 15px rgba(0,195,255,0.1);
+    }
+
+    .trust-box h3{
+      color:#00c3ff;
+      margin-bottom:10px;
+    }
+
+    .trust-box p{
+      color:#bbb;
+      line-height:1.5;
+    }
+
+    /* PRODUTOS */
+
+    .container{
+      width:90%;
+      margin:auto;
+      padding:70px 0;
+    }
+
+    .title{
+      text-align:center;
+      margin-bottom:50px;
+    }
+
+    .title h2{
+      font-size:40px;
+      color:#00c3ff;
+    }
+
+    .title p{
+      color:#bbb;
+      margin-top:10px;
+    }
+
+    .posts{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+      gap:30px;
+    }
+
+    .card{
+      background:#1b1b1b;
+      border-radius:20px;
+      overflow:hidden;
+      transition:0.4s;
+      box-shadow:0 5px 25px rgba(0,0,0,0.5);
+      border:1px solid rgba(255,255,255,0.05);
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+      box-shadow:0 10px 35px rgba(0,195,255,0.3);
+    }
+
+    .card img{
+      width:100%;
+      height:260px;
+      object-fit:cover;
+    }
+
+    .card-content{
+      padding:25px;
+    }
+
+    .card-content h2{
+      color:#00c3ff;
+      margin-bottom:15px;
+      font-size:24px;
+    }
+
+    .card-content p{
+      color:#ccc;
+      line-height:1.6;
+      margin-bottom:15px;
+    }
+
+    .card-content ul{
+      color:#ddd;
+      padding-left:20px;
+      line-height:1.8;
+      margin-bottom:20px;
+    }
+
+    .btn{
+      display:inline-block;
+      width:100%;
+      text-align:center;
+      padding:14px;
+      background:linear-gradient(90deg,#00c3ff,#005bea);
+      color:white;
+      text-decoration:none;
+      border-radius:12px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      opacity:0.9;
+      transform:scale(1.03);
+    }
+
+    /* FOOTER */
+
+    footer{
+      background:#080808;
+      text-align:center;
+      padding:30px;
+      border-top:1px solid rgba(255,255,255,0.1);
+    }
+
+    footer p{
+      color:#999;
+    }
+
+    /* RESPONSIVO */
+
+    @media(max-width:768px){
+
+      header{
+        flex-direction:column;
+        text-align:center;
+      }
+
+      nav{
+        margin-top:20px;
+      }
+
+      nav a{
+        margin:10px;
+        display:inline-block;
+      }
+
+      .hero h2{
+        font-size:38px;
+      }
+
+      .hero p{
+        font-size:17px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+
+  <header>
+
+    <div class="logo">
+      <h1>ACHADINHOS PRIME</h1>
+      <p>Os melhores produtos para o seu dia a dia</p>
+    </div>
+
+    <nav>
+      <a href="#">Promoções</a>
+      <a href="#">Mais vendidos</a>
+    </nav>
+
+  </header>
+
+  <!-- HERO -->
+
+  <section class="hero">
+
+    <div class="hero-content">
+
+      <h2>Os melhores produtos em um só lugar</h2>
+
+      <p>
+        Descubra reviews completos, análises reais e produtos com excelente
+        custo-benefício para comprar com segurança e confiança.
+      </p>
+
+      <a href="#produtos" class="hero-btn">
+        VER PRODUTOS
+      </a>
+
+    </div>
+
+  </section>
+
+  <!-- CONFIANÇA -->
+
+  <section class="trust">
+
+    <div class="trust-box">
+      <h3>✔ Produtos Verificados</h3>
+      <p>
+        Selecionamos apenas produtos populares e bem avaliados.
+      </p>
+    </div>
+
+    <div class="trust-box">
+      <h3>✔ Reviews Reais</h3>
+      <p>
+        Avaliações honestas para ajudar você a comprar melhor.
+      </p>
+    </div>
+
+    <div class="trust-box">
+      <h3>✔ Compra Segura</h3>
+      <p>
+        Links seguros para plataformas confiáveis de venda.
+      </p>
+    </div>
+
+  </section>
+
+  <!-- PRODUTOS -->
+
+  <main class="container" id="produtos">
+
+    <div class="title">
+      <h2>Produtos em Destaque</h2>
+      <p>Os produtos mais procurados do momento</p>
+    </div>
+
+    <section class="posts">
+
+      <!-- CARD 1 -->
+
+      <div class="card">
+
+        <img src="https://m.media-amazon.com/images/I/616a2eBqAIL._AC_SX679_.jpg">
+
+        <div class="card-content">
+
+          <h2>Copo Térmico Premium</h2>
+
+          <p>
+             Copo térmico resistente e moderno, ideal para manter
+      bebidas geladas ou quentes por muito mais tempo.
+          </p>
+
+          <ul>
+           <li>Conservação térmica prolongada</li>
+      <li>Material resistente e durável</li>
+      <li>Design moderno e elegante</li>
+      <li>Tampa segura anti-vazamento</li>
+      <li>Ideal para viagens, academia e trabalho</li>
+      <li>Excelente capacidade térmica</li>
+          </ul>
+
+          <a href="https://amzn.to/4tw9QdR" target="_blank" class="btn">
+            COMPRAR AGORA
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- CARD 2 -->
+
+      <div class="card">
+
+        <img src="https://i.pinimg.com/736x/33/83/bb/3383bb40f667a4d96995932cdef5a384.jpg">
+
+        <div class="card-content">
+
+          <h2>Maquininha Profissional Gold</h2>
+
+          <p>
+            Máquina profissional com acabamento premium
+            e corte extremamente preciso.
+          </p>
+
+          <ul>
+            <li>Bateria recarregável USB</li>
+            <li>Lâmina de alta precisão</li>
+            <li>4 pentes inclusos</li>
+            <li>Ideal para barba e cabelo</li>
+          </ul>
+
+          <a href="https://s.shopee.com.br/gMmSHNfFT" target="_blank" class="btn">
+            COMPRAR AGORA
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- CARD 3 -->
+
+      <div class="card">
+
+        <img src="https://down-br.img.susercontent.com/file/sg-11134301-7ra2a-mbmcol5vfhjh2c">
+
+        <div class="card-content">
+
+          <h2>Fones de Ouvido QKZ AK6 </h2>
+
+          <p>
+            Som de alta qualidade com conforto.
+          </p>
+
+          <ul>
+            <li>Som estéreo de alta qualidade</li>
+      <li>Graves potentes e áudio limpo</li>
+      <li>Microfone integrado</li>
+      <li>Design confortável e moderno</li>
+      <li>Ideal para celular, notebook e games</li>
+      <li>Excelente custo-benefício</li>
+          </ul>
+
+          <a href="https://s.shopee.com.br/3LNZH22OF8" target="_blank" class="btn">
+            COMPRAR AGORA
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+
+  <footer>
+    <p>
+      © 2026 ACHADINHOS PRIME • Todos os direitos reservados
+    </p>
+  </footer>
+
+</body>
+</html>
